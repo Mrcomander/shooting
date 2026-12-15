@@ -102,6 +102,6 @@ MonoBehaviour:
     StoryText: "\uFF08\u2026\u2026\u3055\u3066\u3001\u4FFA\u3082\u5E30\u308A\u652F\u5EA6\u3092\u3057\u306A\u3044\u3068\uFF09"
     CharacterName: "\u81EA\u5206"
   endType: 0
-  nextStory: {fileID: 0}
+  nextStory: {fileID: 11400000, guid: 73df7b4d234baa74eaba164ab0ebc0bd, type: 2}
   nextGaze: {fileID: 0}
   choices: []

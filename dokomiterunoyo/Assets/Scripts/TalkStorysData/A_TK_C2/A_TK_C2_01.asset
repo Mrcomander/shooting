@@ -70,6 +70,6 @@ MonoBehaviour:
     StoryText: "\u4E3B\u4EBA\u516C\uFF08\u3079\u3064\u306B\u3001\u3075\u3064\u3046\u3060\u3063\u305F\u306A\uFF09"
     CharacterName: "\u81EA\u5206"
   endType: 0
-  nextStory: {fileID: 0}
+  nextStory: {fileID: 11400000, guid: 12f19787147de474ab5cdb3c3098bbab, type: 2}
   nextGaze: {fileID: 0}
   choices: []

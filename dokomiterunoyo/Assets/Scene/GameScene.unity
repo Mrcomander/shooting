@@ -816,8 +816,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e90f542172a1ab478e461ce1578e83e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHP: 1000
-  currentHP: 0
 --- !u!4 &476559151
 Transform:
   m_ObjectHideFlags: 0
@@ -2505,7 +2503,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf81df9aee24ed141a5e6cef98fdd18b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  MainLoveMeter: 1000
   head: 0
   body: 0
   leg: 0
@@ -2556,12 +2553,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GazeSceneRunner
   portraitSlot: {fileID: 1950861706}
-  startScene: {fileID: 11400000, guid: 68927c7b3bf1c6d4c963d474fcadcda8, type: 2}
+  startScene: {fileID: 11400000, guid: d93aa42d860bf824ca0e9e533fa898be, type: 2}
   tracker: {fileID: 1466930299}
   dialogueUI: {fileID: 266047352}
   gameManager: {fileID: 0}
   playerHealth: {fileID: 0}
-  clearFlagsOnStart: 1
 --- !u!4 &1466930297
 Transform:
   m_ObjectHideFlags: 0

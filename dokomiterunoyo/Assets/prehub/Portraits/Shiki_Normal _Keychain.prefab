@@ -30,10 +30,10 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1610869114705396907}
   - {fileID: 305300724994104553}
   - {fileID: 1231732493091172891}
   - {fileID: 9040775571573401287}
+  - {fileID: 1610869114705396907}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -138,7 +138,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.4575472, b: 0.9177837, a: 0.4627451}
+  m_Color: {r: 1, g: 0.4575472, b: 0.9177837, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -203,7 +203,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 4, y: -316}
+  m_AnchoredPosition: {x: -24, y: -317}
   m_SizeDelta: {x: -573.64996, y: -652.8775}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5709745806350646193
@@ -227,7 +227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8471396, g: 0.9339623, b: 0.3568441, a: 0.31764707}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -316,7 +316,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.4009434, g: 0.9686857, b: 1, a: 0.41960785}
+  m_Color: {r: 0.1956212, g: 0.26056767, b: 0.26415092, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -381,7 +381,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 102.2, y: 49}
+  m_AnchoredPosition: {x: 116.5, y: 50.1}
   m_SizeDelta: {x: -687.6, y: -1014}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2405445245187674157
@@ -405,7 +405,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.4575472, b: 0.9177837, a: 0.4627451}
+  m_Color: {r: 1, g: 0.4575472, b: 0.9177837, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -434,4 +434,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 633e0abfab73700469a4a3d80325d6b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OverlapTimer
-  bodyPart: 0
+  bodyPart: 3

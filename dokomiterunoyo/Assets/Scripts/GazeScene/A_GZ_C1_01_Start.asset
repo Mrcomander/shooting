@@ -32,4 +32,4 @@ MonoBehaviour:
     hpChange: 0
     setFlags: []
     nextScene: {fileID: 0}
-    nextTalk: {fileID: 11400000, guid: ff4308bbf4cdf104ba98397457ec4773, type: 2}
+    nextTalk: {fileID: 11400000, guid: be5108949359c2844b5d6aa09262bed2, type: 2}
