@@ -23,11 +23,7 @@ MonoBehaviour:
       order: 
       flag: {fileID: 11400000, guid: af912d78172f557429da7ec1a1430236, type: 2}
       value: 0
-    lines:
-    - id: 
-      speaker: 
-      text: 
-      portraitPrefab: {fileID: 0}
+    lines: []
     loveChange: 0
     hpChange: 0
     setFlags: []
